@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "colabkit"
+version = "0.1.0"
+description = "Plain-English error help for beginner bioinformatics in Colab"
+
+[tool.setuptools]
+py-modules = ["colabkit"]
